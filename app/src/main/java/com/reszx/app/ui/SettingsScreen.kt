@@ -7,6 +7,8 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.RadioButtonUnchecked
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -68,7 +70,7 @@ fun SettingsScreen(onBack: () -> Unit) {
                             Modifier.size(36.dp).background(Color(ci), RoundedCornerShape(18.dp))
                         )
                         IconButton(onClick = { bubbleColor = ci; Prefs.setBubbleColor(ctx, ci) }) {
-                            Icon(if (bubbleColor == ci) Icons.Default.CheckCircle else Icons.Default.Circle, null, tint = Color(ci))
+                            Icon(if (bubbleColor == ci) Icons.Default.CheckCircle else Icons.Default.RadioButtonUnchecked, null, tint = Color(ci))
                         }
                     }
                 }
@@ -96,7 +98,7 @@ fun SettingsScreen(onBack: () -> Unit) {
                     listOf(0xFFFF0000, 0xFFFFFFFF, 0xFF8B5CF6, 0xFF10B981, 0xFFFFF000).forEach { c ->
                         val ci = c.toInt()
                         IconButton(onClick = { crossColor = ci; Prefs.setCrosshairColor(ctx, ci) }) {
-                            Icon(if (crossColor == ci) Icons.Default.CheckCircle else Icons.Default.Circle, null, tint = Color(ci))
+                            Icon(if (crossColor == ci) Icons.Default.CheckCircle else Icons.Default.RadioButtonUnchecked, null, tint = Color(ci))
                         }
                     }
                 }
