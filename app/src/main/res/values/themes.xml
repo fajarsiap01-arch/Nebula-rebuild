@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Reszx" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#1C1B20</item>
+        <item name="android:navigationBarColor">#1C1B20</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
